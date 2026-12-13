@@ -103,7 +103,7 @@ function layout() {
 
   // glasen står på bordet
   if (L.portrait) {
-    L.vx = [W * 0.295, W * 0.705];
+    L.vx = [W * 0.2, W * 0.8];   // isär, så att kannans handtag inte ligger över högra glaset
   } else {
     L.vx = [W * 0.565, W * 0.815];
   }
@@ -546,7 +546,7 @@ function jhStrale(g) { return Math.max(10, g.h * 0.22); }
 
 /* ---------------- HUD ---------------- */
 function drawHud() {
-  text('Vattenkannan', Math.max(W * 0.035, 76), L.titleY, L.titleFs, COL.ink, 'left');
+  text('Vattenkannan', Math.max(W * 0.035, 88), L.titleY, L.titleFs, COL.ink, 'left');
   for (let i = 0; i < 4; i++) {
     const x = L.starX0 + i * L.starGap;
     const on = i < G.stars;
